@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.caja1 {
+    background-color: #ffffff;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja2 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja3 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+.caja4 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja5 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja6 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja7 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja8 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    
+}
+.caja9 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.caja10 {
+    background-color: #9c9c9c;
+    border: 2px solid #370eff;
+    height: 300px;
+}
+
+.caja11 {
+    background-color: #ffffff;
+    border: 2px solid #370eff;
+    height: 300px;
+}
+
+.caja12 {
+    background-color: #9c9c9c;
+    border: 2px solid #370eff;
+    height: 300px;
+}
+
+.caja13 {
+    background-color: #ffffff;
+    border: 2px solid #370eff;
+    height: 300px;
+}
+
+.caja14 {
+    background-color: #ffffff;
+    border: 2px solid #370eff;
+    height: 300px;
+}
+
+.caja15 {
+    background-color: #ffffff;
+    border: 2px solid #370eff;
+    height: 300px;
+}
